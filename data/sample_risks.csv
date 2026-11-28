@@ -1,0 +1,7 @@
+RiskId,BusinessValue,FearedEvent,RiskSource,Likelihood,Gravity,ControlEffectiveness,TreatmentPlan,Owner
+RSK-01,Customer ERP Database,Ransomware encryption & 72h outage,Cybercrime Syndicate,4,4,0.25,Deploy immutable offline backups & EDR isolation,CISO
+RSK-02,Identity Provider (AD/SSO),Privileged credential compromise via phishing,Opportunistic Attacker,4,4,0.50,Enforce FIDO2 phishing-resistant MFA for admins,IAM Lead
+RSK-03,Public Web Portal,SQL injection leading to PII exfiltration,External Hacktivist,3,4,0.50,Enable WAF OWASP rules & parameterized query audit,AppSec Lead
+RSK-04,SaaS Payroll Vendor,Third-party supplier data breach,Supply Chain Compromise,3,3,0.25,Mandate vendor SOC 2 Type II & breach SLA clause,GRC Manager
+RSK-05,Corporate Wi-Fi & VPN,Unauthorized lateral movement from guest network,Insider / Rogue Device,2,3,0.50,Enforce 802.1X NAC and VLAN segmentation,NetOps Lead
+RSK-06,Email Gateway,Business Email Compromise (BEC) invoice fraud,Financial Fraud Group,3,3,0.33,Configure DMARC reject policy & finance call-back rule,SecOps Lead
